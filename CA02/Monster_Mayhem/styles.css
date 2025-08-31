@@ -1,0 +1,89 @@
+/* 
+
+    CA02
+    STUDENT: Rhuan Mendanha Eli Raimundo
+    STUDENT NUMBER: 2023186
+
+*/
+
+/* Styling for the HTML elements */
+body {
+margin: 0; /* Remove default margin */
+padding: 0; /* Remove default padding */
+font-family: Arial, sans-serif; /* Set font family */
+background-color: rgb(0, 12, 67); /* Set background color */
+}
+
+#grid-container {
+display: flex; /* Use flexbox for layout */
+flex-wrap: wrap; /* Allow grid items to wrap */
+width: 1100px; /* Width of the grid container */
+margin: 50px auto; /* Center the grid container */
+}
+
+.hexagon {
+/* Styling for each hexagon */
+width: 100px; /* Width of hexagon */
+height: 115px; /* Height of hexagon */
+background-color: #ccc; /* Background color of hexagon */
+position: relative; /* Set position to relative */
+margin: 5px; /* Margin around hexagon */
+clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%); /* Clip hexagon to create shape */
+transform: rotate(30deg); /* Rotate hexagon */
+transition: background-color 0.3s; /* Smooth transition for background color */
+}
+
+/* Pseudo-elements for creating the hexagon shape */
+.hexagon:before,
+.hexagon:after {
+content: ''; /* Empty content for pseudo-elements */
+position: absolute; /* Set position to absolute */
+width: 100%; /* Set width to 100% */
+height: 100%; /* Set height to 100% */
+background-color: inherit; /* Inherit background color */
+clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%); /* Clip pseudo-elements to create shape */
+}
+
+.hexagon:before {
+top: -57.5px; /* Position pseudo-element above hexagon */
+}
+
+.hexagon:after {
+bottom: -57.5px; /* Position pseudo-element below hexagon */
+}
+
+/* Highlight effect on hover */
+.highlighted {
+background-color: yellow; /* Change background color on hover */
+}
+
+/* Selected hexagon style */
+.selected {
+background-color: green; /* Change background color when selected */
+}
+
+/* Monster style */
+.monster {
+background-color: red; /* Change background color for monster */
+transition: background-color 0.3s; /* Smooth transition for background color */
+}
+
+/* Highlighted path style */
+.highlighted-path {
+background-color: blue !important; /* Change background color for highlighted path */
+}
+
+/* Obstacle style */
+.obstacle {
+background-color: black; /* Set background color for obstacle */
+}
+
+/* Power-up style */
+.power-up {
+background-color: gold; /* Set background color for power-up */
+}
+
+/* Goal style */
+.goal {
+background-color: purple; /* Set background color for goal */
+}
